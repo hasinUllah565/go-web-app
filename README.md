@@ -22,7 +22,7 @@ A responsive personal portfolio for Hasin Ullah, a DevOps Engineer focused on CI
 
 ## 2. GitHub Actions + Argo CD
 
-![GitHub Actions and Argo CD Workflow](images/github-actions-argocd-flow.png)
+![GitHub Actions and Argo CD Workflow](/static/images/github-actions-argocd-flow.png)
 
 Create an end-to-end workflow using GitHub Actions for CI and Argo CD for GitOps-based Kubernetes delivery.
 
