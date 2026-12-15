@@ -1,3 +1,6 @@
+
+
+
 # Hasin Ullah | DevOps Engineer Portfolio
 
 A responsive personal portfolio for Hasin Ullah, a DevOps Engineer focused on CI/CD, Kubernetes, Docker, AWS, and DevSecOps. It is served by a small Go application that uses only the standard `net/http` package.
@@ -16,6 +19,16 @@ A responsive personal portfolio for Hasin Ullah, a DevOps Engineer focused on CI
 - Inline SVG icons (`static/images/icons.svg`)
 
 ## Project structure
+
+## 2. GitHub Actions + Argo CD
+
+![GitHub Actions and Argo CD Workflow](images/github-actions-argocd-flow.png)
+
+Create an end-to-end workflow using GitHub Actions for CI and Argo CD for GitOps-based Kubernetes delivery.
+
+Learn workflow YAML, automated testing, image publishing and deployment.
+
+**Estimated hands-on time:** 2 days
 
 ```
 go-web-app/
