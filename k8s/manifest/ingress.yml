@@ -2,15 +2,13 @@ apiVersion: networking.k8s.io/v1
 kind: Ingress
 metadata:
   name: go-web-app
-  labels:
-    app: go-web-app
 spec:
   ingressClassName: nginx
   rules:
-    - host: portfolio.local
+    - host: profile.local        # <-- host added here
       http:
         paths:
-          - path: /
+          - path: /                # path
             pathType: Prefix
             backend:
               service:
