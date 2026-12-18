@@ -26,7 +26,7 @@ func request(h http.Handler, method, path string) *httptest.ResponseRecorder {
 func TestPages(t *testing.T) {
 	h := newTestHandler(t)
 	tests := []struct{ path, want string }{
-		{"/", "Hello, I’m Hasin Ullah"},
+		{"/", "Hi, I’m Hasin Ullah Devops Engineer"},
 		{"/about", "About Hasin Ullah"},
 		{"/projects", "Enterprise DevSecOps CI/CD Pipeline"},
 		{"/contact", "github.com/hasinUllah565"},
